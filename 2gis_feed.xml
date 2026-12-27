@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-27 08:18">
+<yml_catalog date="2026-12-27 08:19">
   <shop>
     <name>Livi Jewelry</name>
     <company>Livi Jewelry — Авторские украшения ручной работы</company>
@@ -564,16 +564,6 @@
         <picture>https://livijewelry.kz/assets/kole-tsvetnaya-yashma-i-braslet-51000.webp</picture>
         <vendor>Livi Jewelry</vendor>
         <description><![CDATA[В комплекте: Колье Цветная Яшма — 35 000 тг, Браслет — 16 000 тг. Полная стоимость комплекта — 51 000 тг. Каждое изделие можно приобрести по отдельности или полным сетом. Изысканный авторский комплект ручной работы из отборных натуральных камней. Стойкая гипоаллергенная фурнитура комфортна для чувствительной кожи и не темнеет. Фирменная подарочная упаковка Livi Jewelry.]]></description>
-      </offer>
-      <offer id="prod_101" available="true">
-        <name>Гальяно в черном цвете</name>
-        <url>https://livijewelry.kz/product/prod_101.html</url>
-        <price>50000</price>
-        <currencyId>KZT</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://livijewelry.kz/assets/galyano-v-chernom-tsvete-50000.webp</picture>
-        <vendor>Livi Jewelry</vendor>
-        <description><![CDATA[Авторское украшение ручной работы: Гальяно в черном цвете. Выполнено из отборных натуральных минералов высокого качества селекции с природным сиянием и неповторимой текстурой. Гипоаллергенная ювелирная фурнитура со стойким защитным покрытием не темнеет и безопасна для чувствительной кожи. Быстрая бережная доставка по Казахстану. Фирменная подарочная шкатулка и бархатный мешочек Livi Jewelry.]]></description>
       </offer>
       <offer id="prod_102" available="true">
         <name>Колье из Агата и ювелирного стекла</name>
