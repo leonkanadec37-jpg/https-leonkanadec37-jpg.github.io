@@ -1202,10 +1202,11 @@
         "is_full": false
       }
     ],
-    "inStock": true,
+    "inStock": false,
     "featured": false,
     "drive_id": "1LBdWHTzAGki-IKwTVrKOK9tqSjtcPUuL",
-    "archived": false
+    "archived": true,
+    "archived_at": "2026-12-27"
   },
   {
     "id": "prod_29",
