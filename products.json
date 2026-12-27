@@ -3316,12 +3316,14 @@
       "clasp": "Ювелирный карабин с удлинителем",
       "packaging": "Фирменная подарочная шкатулка и бархатный мешочек Livi Jewelry"
     },
-    "inStock": true,
+    "inStock": false,
     "featured": false,
     "images": [
       "assets/kole-galyano-kholodnyy-led-60000.webp",
       "assets/kole-galyano-kholodnyy-led-60000-2.webp"
-    ]
+    ],
+    "archived": true,
+    "archived_at": "2026-12-27"
   },
   {
     "id": "prod_107",
