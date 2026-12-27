@@ -2514,9 +2514,11 @@
       "clasp": "Разъемный замок-карабин трансформер",
       "packaging": "Фирменная подарочная шкатулка и бархатный мешочек Livi Jewelry"
     },
-    "inStock": true,
+    "inStock": false,
     "featured": true,
-    "drive_id": "16n8UZccwt7JWMrddoAjRkXfmHQa1EzSn"
+    "drive_id": "16n8UZccwt7JWMrddoAjRkXfmHQa1EzSn",
+    "archived": true,
+    "archived_at": "2026-12-27"
   },
   {
     "id": "prod_82",
