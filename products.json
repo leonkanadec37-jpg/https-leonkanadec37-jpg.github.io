@@ -402,9 +402,11 @@
         "is_full": false
       }
     ],
-    "inStock": true,
+    "inStock": false,
     "featured": true,
-    "drive_id": "16GJozXXq1jhRF0X9_EaXKQg812BGUnsW"
+    "drive_id": "16GJozXXq1jhRF0X9_EaXKQg812BGUnsW",
+    "archived": true,
+    "archived_at": "2026-12-28"
   },
   {
     "id": "prod_12",
