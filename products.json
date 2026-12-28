@@ -710,14 +710,16 @@
       "clasp": "Разъемный замок-карабин трансформер",
       "packaging": "Фирменная подарочная шкатулка и бархатный мешочек Livi Jewelry"
     },
-    "inStock": true,
+    "inStock": false,
     "featured": true,
     "drive_id": "1N8ypvM0U3s4r7zamH7SetK7iMdKEDnQQ",
     "images": [
       "assets/ukrashenie-sotuar-iz-agata-i-granata-36000-4.webp",
       "assets/ukrashenie-sotuar-iz-agata-i-granata-36000-5.webp",
       "assets/ukrashenie-sotuar-iz-agata-i-granata-36000.webp"
-    ]
+    ],
+    "archived": true,
+    "archived_at": "2026-12-28"
   },
   {
     "id": "prod_18",
