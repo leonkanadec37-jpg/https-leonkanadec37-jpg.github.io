@@ -28,18 +28,6 @@
         <vendor>Livi Jewelry</vendor>
         <description><![CDATA[Роскошное многорядное колье из отборного натурального пресноводного жемчуга с акцентной подвеской из крупной барочной жемчужины с радужным люстром. Идеально подчеркивает линию ключиц и зону декольте, гармонично дополняя свадебный, вечерний или деловой образ. Собрано на прочном ювелирном тросике со стойкой гипоаллергенной фурнитурой.]]></description>
       </offer>
-      <offer id="prod_02" available="true">
-        <name>Колье из натурального жемчуга и горного хрусталя (Премиум)</name>
-        <url>https://livijewelry.kz/product/prod_02.html</url>
-        <price>80000</price>
-        <currencyId>KZT</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://livijewelry.kz/assets/kole-iz-naturalnogo-zhemchuga-i-gornogo-hrustalya-premium-80000-2.webp</picture>
-        <picture>https://livijewelry.kz/assets/kole-iz-naturalnogo-zhemchuga-premium-80000.webp</picture>
-        <picture>https://livijewelry.kz/assets/kole-iz-naturalnogo-zhemchuga-i-gornogo-hrustalya-premium-80000-3.webp</picture>
-        <vendor>Livi Jewelry</vendor>
-        <description><![CDATA[Многослойное колье из натурального жемчуга премиальной селекции и искрящегося граненого горного хрусталя с акцентной подвеской из барочной жемчужины. Игра граней горного хрусталя усиливает перламутровое сияние жемчуга, создавая воздушный праздничный образ. Гипоаллергенная фурнитура не тускнеет и комфортна для чувствительной кожи.]]></description>
-      </offer>
       <offer id="prod_04" available="true">
         <name>Позолоченная цепь и браслет с барочным жемчугом</name>
         <url>https://livijewelry.kz/product/prod_04.html?v=full</url>
