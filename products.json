@@ -455,9 +455,11 @@
         "is_full": false
       }
     ],
-    "inStock": true,
+    "inStock": false,
     "featured": true,
-    "drive_id": "17vHSj1El_xHVDGyMzp4QG5riLrc96qrf"
+    "drive_id": "17vHSj1El_xHVDGyMzp4QG5riLrc96qrf",
+    "archived": true,
+    "archived_at": "2026-12-28"
   },
   {
     "id": "prod_13",
